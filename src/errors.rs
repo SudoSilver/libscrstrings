@@ -4,7 +4,7 @@ use std::fmt::{Display, Formatter, Result as FmtResult};
 use std::num::{ParseFloatError, ParseIntError};
 use std::str::ParseBoolError;
 
-#[derive(Debug)]
+#[derive(Debug, PartialEq)]
 pub enum StringConversionError {
     /// Error source: std::num::ParseIntError
     /// Cause: Tried to convert a non integer string to an integer
